@@ -1,0 +1,5 @@
+name: HeadBounty
+version: 1.0
+main: me.shouko.headbounty.HeadBounty
+api-version: 1.20
+depend: [Vault]
