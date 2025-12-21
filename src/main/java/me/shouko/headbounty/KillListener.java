@@ -26,6 +26,8 @@ public class KillListener implements Listener {
         double value = Math.min(balance * PERCENT, MAX);
         if (value < 1) return;
 
+        HeadBounty.economy.withdrawPlayer(victim, value);
+
         ItemStack head = new ItemStack(Material.PLAYER_HEAD);
         SkullMeta meta = (SkullMeta) head.getItemMeta();
         meta.setOwningPlayer(victim);
